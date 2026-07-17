@@ -1,0 +1,89 @@
+# ===========================
+# Dependencies
+# ===========================
+node_modules/
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+.env.*
+!.env.example
+
+# ===========================
+# Build Output
+# ===========================
+dist/
+build/
+.next/
+out/
+
+# ===========================
+# Logs
+# ===========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Editor Files
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===========================
+# Coverage
+# ===========================
+coverage/
+.nyc_output/
+
+# ===========================
+# Cache
+# ===========================
+.cache/
+.parcel-cache/
+.eslintcache
+
+# ===========================
+# Runtime Files
+# ===========================
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ===========================
+# Uploads (Optional)
+# Uncomment if uploads are generated dynamically
+# ===========================
+uploads/
+public/uploads/
+
+# ===========================
+# Temporary Files
+# ===========================
+tmp/
+temp/
+
+# ===========================
+# Package Manager
+# ===========================
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Uncomment ONE lock file depending on your package manager.
+# If you're working in a team, it's generally recommended to
+# keep the lock file committed instead of ignoring it.
